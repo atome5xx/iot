@@ -1,0 +1,10 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+MPU6050_light
+WebSockets
+ESP32Servo
+ESP32Servo360
+HttpClient
+WiFi
+ArduinoJson
